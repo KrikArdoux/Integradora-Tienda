@@ -1,0 +1,32 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Java y Maven
+target/
+*.class
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Credenciales del bot
+token.txt
+credenciales.txt
+
+# Archivos de configuracion local
+application-local.properties
+
+# Registros
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
